@@ -18,13 +18,20 @@ npm start
 
 Then open `http://localhost:8000`.
 
+## Build setup
+Run this locally to produce the static `dist/` output:
+
+```bash
+npm run build
+```
+
 ## Cloudflare Pages deployment
 1. Push this repository to GitHub on branch `main`.
 2. In Cloudflare, create a new Pages project and connect the repo.
 3. Select branch `main`.
 4. Set the framework preset to `None`.
-5. Leave build command blank.
-6. Leave build output directory blank or use `/`.
+5. Set the build command to `npm run build`.
+6. Set the build output directory to `dist`.
 7. Deploy.
 
 ## Domain setup
